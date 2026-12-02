@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e6">
+<title>Stunde 01 · Fragen &amp; Zahlen · Kompass Deutsch</title>
+<link rel="icon" href="../../assets/kompass.svg">
+<link rel="stylesheet" href="../../assets/kompass.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="../../assets/kompass.js"></script>
+<script>
+Kompass.start({
+  id: '01-fragen-zahlen', nr: '01', part: 'stunde',
+  title: 'Fragen & Zahlen bis 100',
+  next: {
+    title: 'Hausaufgabe · домашнее задание',
+    text: 'Около 20 минут. Сделай его до следующего занятия.',
+    href: 'hausaufgabe.html', button: 'Открыть домашнее задание →',
+    qr: '../../qr/01-fragen-zahlen-ha.png'
+  },
+  slides: [
+
+  /* ---------------- START ---------------- */
+  { type: 'start', phase: 'start',
+    title: 'Fragen stellen &amp; Zahlen bis 100',
+    qr: '../../qr/01-fragen-zahlen.png', qrText: 'Открой занятие на телефоне',
+    html: '<p class="lead">Stunde 01 · Lektion 2 · <i>Bekanntschaft. Fragen</i></p>' +
+      '<p><b>Сегодня ты:</b></p><ul class="goals">' +
+      '<li>задаёшь вопросы с <b>W-словами</b>, не путая порядок слов;</li>' +
+      '<li>уверенно читаешь и пишешь <b>числа 10–100</b>;</li>' +
+      '<li>проводишь <b>мини-интервью</b>: имя, возраст, откуда, где живёт, профессия.</li></ul>' },
+
+  /* ---------------- AUFWÄRMEN ---------------- */
+  { type: 'diktat', phase: 'warm', time: '4 мин',
+    title: 'Zahlen-Diktat',
+    task: 'Я называю число по-немецки, ты пишешь его <b>цифрами</b>. Внимание на пары 13/30, 17/70!',
+    items: [ { say: '13' }, { say: '30' }, { say: '17' }, { say: '70' }, { say: '46' },
+             { say: '64' }, { say: '89' }, { say: '98' }, { say: '51' }, { say: '15' } ] },
+
+  { type: 'choice', phase: 'warm', time: '3 мин',
+    title: 'Wie schreibt man das?',
+    task: 'Как правильно пишется число?',
+    items: [
+      { q: '<b>16</b>', options: ['sechzehn', 'sechszehn', 'sechsehn'], answer: 'sechzehn', explain: 'sechs теряет -s: sech<b>zehn</b>.' },
+      { q: '<b>17</b>', options: ['siebzehn', 'siebenzehn', 'siebzen'], answer: 'siebzehn', explain: 'sieben теряет -en: sieb<b>zehn</b>.' },
+      { q: '<b>30</b>', options: ['dreißig', 'dreizig', 'dreisig'], answer: 'dreißig', explain: 'Единственный десяток на <b>-ßig</b>, а не на -zig.' },
+      { q: '<b>21</b>', options: ['einundzwanzig', 'einsundzwanzig', 'zwanzigeins'], answer: 'einundzwanzig', explain: 'eins → <b>ein</b>und…' },
+      { q: '<b>60</b>', options: ['sechzig', 'sechszig', 'sechsig'], answer: 'sechzig' },
+      { q: '<b>77</b>', options: ['siebenundsiebzig', 'siebzigsieben', 'siebenundsiebenzig'], answer: 'siebenundsiebzig', explain: 'Сначала единицы, потом десятки: <b>sieben</b>-und-<b>siebzig</b>.' }
+    ] },
+
+  /* ---------------- THEORIE ---------------- */
+  { type: 'text', phase: 'theorie', time: '4 мин',
+    title: 'Die W-Wörter',
+    task: 'Вопросительные слова почти все начинаются на <b>W</b>. Читается как русское «в».',
+    html: '<div class="wgrid">' +
+      '<div><b>wer?</b><span>кто?</span><i>Wer ist das?</i></div>' +
+      '<div><b>was?</b><span>что?</span><i>Was machst du?</i></div>' +
+      '<div><b>wo?</b><span>где?</span><i>Wo wohnst du?</i></div>' +
+      '<div><b>woher?</b><span>откуда?</span><i>Woher kommst du?</i></div>' +
+      '<div><b>wohin?</b><span>куда?</span><i>Wohin gehst du?</i></div>' +
+      '<div><b>wann?</b><span>когда?</span><i>Wann arbeitest du?</i></div>' +
+      '<div><b>wie?</b><span>как?</span><i>Wie heißt du?</i></div>' +
+      '<div><b>wie alt?</b><span>сколько лет?</span><i>Wie alt bist du?</i></div>' +
+      '<div><b>wie lange?</b><span>как долго?</span><i>Wie lange lernst du Deutsch?</i></div>' +
+      '<div><b>wie viel?</b><span>сколько?</span><i>Wie viel ist zehn plus zwölf?</i></div>' +
+      '</div>' +
+      '<div class="tip"><b>wo · woher · wohin</b>: где · откуда · куда.<br>' +
+      'Wo? → <i>in</i> Berlin · Woher? → <i>aus</i> Berlin · Wohin? → <i>nach</i> Berlin / <i>ins</i> Kino</div>' },
+
+  { type: 'text', phase: 'theorie', time: '4 мин',
+    title: 'Wortstellung: порядок слов в вопросе',
+    html: '<h3>Вопрос с W-словом</h3>' +
+      '<div class="chips"><span class="w">Wo<small>1 · W-слово</small></span><span class="v">wohnst<small>2 · глагол</small></span><span class="s">du<small>3 · кто</small></span><span>?</span></div>' +
+      '<div class="chips"><span class="w">Was<small>1</small></span><span class="v">machen<small>2</small></span><span class="s">Sie<small>3</small></span><span>heute?</span></div>' +
+      '<div class="rule">W-слово → <b>сразу глагол</b> → потом подлежащее.<br>Никогда не «Wo <s>du wohnst</s>?», хотя по-русски так можно сказать: «Где ты живёшь?»</div>' +
+      '<h3>Вопрос «да / нет»</h3>' +
+      '<div class="chips"><span class="v">Wohnst<small>1 · глагол</small></span><span class="s">du<small>2</small></span><span>in Berlin?</span></div>' +
+      '<p class="ex">— Ja, ich wohne in Berlin. <span class="ru">/</span> — Nein, ich wohne in Wien.</p>' +
+      '<div class="tip">W-вопрос: глагол на <b>2-м</b> месте. Вопрос без W-слова: глагол на <b>1-м</b> месте.</div>' },
+
+  { type: 'text', phase: 'theorie', time: '4 мин',
+    title: 'Zahlen 10–100',
+    html: '<div class="bignum">47 = <em>sieben</em>·und·<em>vierzig</em><small>«семь и сорок»: сначала единицы, потом десятки, и всё одним словом</small></div>' +
+      '<table class="t"><thead><tr><th>10–19</th><th>десятки</th></tr></thead><tbody>' +
+      '<tr><td>10 zehn · 11 elf · 12 zwölf</td><td>20 zwanzig · <b>30 dreißig</b></td></tr>' +
+      '<tr><td>13 dreizehn · 14 vierzehn · 15 fünfzehn</td><td>40 vierzig · 50 fünfzig</td></tr>' +
+      '<tr><td><b>16 sechzehn · 17 siebzehn</b></td><td><b>60 sechzig · 70 siebzig</b></td></tr>' +
+      '<tr><td>18 achtzehn · 19 neunzehn</td><td>80 achtzig · 90 neunzig · 100 hundert</td></tr></tbody></table>' +
+      '<h3>Ловушки</h3><div class="trap">' +
+      '<div><b>sechs</b> → sech<b>zehn</b>, sech<b>zig</b> (без -s)</div>' +
+      '<div><b>sieben</b> → sieb<b>zehn</b>, sieb<b>zig</b> (без -en)</div>' +
+      '<div><b>30</b> → drei<b>ßig</b>, а не -zig</div>' +
+      '<div><b>eins</b> → <b>ein</b>undzwanzig, <b>ein</b>unddreißig …</div></div>' },
+
+  { type: 'text', phase: 'theorie', time: '3 мин',
+    title: 'Kompass-Tipp: du arbeit<b>e</b>st, du heiß<b>t</b>',
+    html: '<table class="t"><thead><tr><th></th><th>arbeiten</th><th>finden</th><th>heißen</th><th>tanzen</th></tr></thead><tbody>' +
+      '<tr><td>ich</td><td>arbeite</td><td>finde</td><td>heiße</td><td>tanze</td></tr>' +
+      '<tr><td>du</td><td>arbeit<b>est</b></td><td>find<b>est</b></td><td>heiß<b>t</b></td><td>tanz<b>t</b></td></tr>' +
+      '<tr><td>er / sie / es</td><td>arbeit<b>et</b></td><td>find<b>et</b></td><td>heißt</td><td>tanzt</td></tr>' +
+      '<tr><td>ihr</td><td>arbeit<b>et</b></td><td>find<b>et</b></td><td>heißt</td><td>tanzt</td></tr></tbody></table>' +
+      '<div class="rule">Основа на <b>-t / -d</b> (arbeit-, find-, antwort-) → добавляем <b>-e-</b>, чтобы можно было произнести: du arbeit<b>e</b>st, er arbeit<b>e</b>t.</div>' +
+      '<div class="tip">Основа на <b>-s / -ß / -z</b> (heiß-, tanz-, sitz-) → у <b>du</b> только <b>-t</b>: du heißt, du tanzt, du sitzt.</div>' },
+
+  /* ---------------- ÜBEN ---------------- */
+  { type: 'match', phase: 'ueben', time: '3 мин',
+    title: 'W-Wort ↔ перевод',
+    pairs: [['wer', 'кто'], ['was', 'что'], ['wo', 'где'], ['woher', 'откуда'], ['wohin', 'куда'], ['wann', 'когда'], ['wie', 'как'], ['wie alt', 'сколько лет']] },
+
+  { type: 'choice', phase: 'ueben', time: '5 мин',
+    title: 'Welches W-Wort passt?',
+    task: 'Какое вопросительное слово подходит к ответу?',
+    items: [
+      { q: '___ heißt du? — Ich heiße Olga.', options: ['Wie', 'Wer', 'Was'], answer: 'Wie', explain: 'Wie heißt du? — как тебя зовут?' },
+      { q: '___ kommst du? — Aus Russland.', options: ['Woher', 'Wo', 'Wohin'], answer: 'Woher', hint: 'Ответ «<b>aus</b> …» = откуда.' },
+      { q: '___ wohnt Tim? — In Hamburg.', options: ['Wo', 'Woher', 'Wohin'], answer: 'Wo', hint: 'Ответ «<b>in</b> …» = где.' },
+      { q: '___ gehst du heute? — Ins Kino.', options: ['Wohin', 'Wo', 'Wann'], answer: 'Wohin', hint: '«<b>ins</b> Kino» — куда?' },
+      { q: '___ ist das? — Das ist Herr Braun.', options: ['Wer', 'Was', 'Wie'], answer: 'Wer', hint: 'Herr Braun — человек. Кто?' },
+      { q: '___ trinkst du? — Tee.', options: ['Was', 'Wer', 'Wie'], answer: 'Was' },
+      { q: '___ arbeitest du? — Am Abend.', options: ['Wann', 'Wo', 'Wie'], answer: 'Wann', hint: '«am Abend» = вечером. Когда?' },
+      { q: '___ alt ist Lena? — Sie ist 25.', options: ['Wie', 'Was', 'Wann'], answer: 'Wie' },
+      { q: '___ lange lernst du Deutsch? — Zwei Monate.', options: ['Wie', 'Wann', 'Was'], answer: 'Wie' },
+      { q: '___ ist das? — Das ist Kaffee.', options: ['Was', 'Wer', 'Wo'], answer: 'Was' }
+    ] },
+
+  { type: 'order', phase: 'ueben', time: '5 мин',
+    title: 'Satzbau: собери вопрос',
+    task: 'Нажимай на слова по порядку. Первое слово само станет с заглавной буквы.',
+    hint: 'Проверь: после W-слова сразу идёт глагол.',
+    items: [
+      { tiles: ['woher', 'kommst', 'du'] },
+      { tiles: ['wo', 'wohnt', 'Anna'] },
+      { tiles: ['was', 'machen', 'Sie', 'heute'] },
+      { tiles: ['wie', 'lange', 'lernst', 'du', 'Deutsch'] },
+      { tiles: ['wohnst', 'du', 'in Berlin'], hint: 'Здесь нет W-слова. Значит, глагол на 1-м месте.' },
+      { tiles: ['wie', 'alt', 'ist', 'er'] }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '5 мин',
+    title: 'Frag nach!',
+    task: 'Задай вопрос к выделенной части. Пиши целым вопросом, знак «?» можно не ставить.',
+    hint: 'Найди W-слово для выделенной части, а потом поставь глагол на 2-е место.',
+    items: [
+      { q: 'Ich heiße <b>Marta</b>.', answers: ['Wie heißt du?', 'Wie heißen Sie?'] },
+      { q: 'Paul wohnt <b>in Köln</b>.', answers: ['Wo wohnt Paul?', 'Wo wohnt er?'] },
+      { q: 'Wir kommen <b>aus Polen</b>.', answers: ['Woher kommt ihr?', 'Woher kommen Sie?'] },
+      { q: 'Sie geht <b>ins Café</b>.', answers: ['Wohin geht sie?', 'Wo geht sie hin?'] },
+      { q: 'Ich bin <b>22</b>.', answers: ['Wie alt bist du?', 'Wie alt sind Sie?'] },
+      { q: '<b>Max</b> spielt Gitarre.', answers: ['Wer spielt Gitarre?'] }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '4 мин',
+    title: 'Die richtige Endung',
+    task: 'Впиши окончание глагола.',
+    hint: 'Вспомни: -t/-d в основе → +e (arbeit<b>e</b>st); -s/-ß/-z → у du только -t.',
+    items: [
+      { text: 'Du arbeit[est] viel.' },
+      { text: 'Er antwort[et] gut.' },
+      { text: 'Wie heiß[t] du?' },
+      { text: 'Ihr arbeit[et] heute.' },
+      { text: 'Du tanz[t] sehr gut.' },
+      { text: 'Sie (она) find[et] das gut.' }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '4 мин',
+    title: 'Zahlen schreiben',
+    task: 'Напиши число словом.',
+    placeholder: 'словом…',
+    hint: 'Сначала единицы, потом «und», потом десятки, и всё одним словом.',
+    items: [
+      { q: '<b>15</b>', answers: ['fünfzehn'] },
+      { q: '<b>38</b>', answers: ['achtunddreißig'] },
+      { q: '<b>66</b>', answers: ['sechsundsechzig'], hint: 'Единицы — sechs (с -s), десятки — sechzig (без -s).' },
+      { q: '<b>71</b>', answers: ['einundsiebzig'] },
+      { q: '<b>99</b>', answers: ['neunundneunzig'] }
+    ] },
+
+  /* ---------------- FESTIGEN ---------------- */
+  { type: 'speak', phase: 'festigen', time: '8 мин',
+    title: 'Interview',
+    task: 'Преподаватель играет роль. Задай ему вопросы на <b>Sie</b> и заполни анкету. Потом поменяйтесь: он спрашивает тебя на <b>du</b>.',
+    html: '<div class="card"><dl class="steck">' +
+      '<dt>Name</dt><dd>?</dd><dt>Alter</dt><dd>?</dd><dt>Heimatland</dt><dd>?</dd>' +
+      '<dt>Wohnort</dt><dd>?</dd><dt>Beruf</dt><dd>?</dd><dt>Hobby</dt><dd>?</dd></dl></div>',
+    hints: ['Wie heißen Sie?', 'Wie alt sind Sie?', 'Woher kommen Sie?', 'Wo wohnen Sie?', 'Was sind Sie von Beruf?', 'Was machen Sie gern?'],
+    teacher: '<dl class="steck"><dt>Name</dt><dd>Jonas Weber</dd><dt>Alter</dt><dd>29</dd><dt>Heimatland</dt><dd>Österreich</dd>' +
+      '<dt>Wohnort</dt><dd>Linz</dd><dt>Beruf</dt><dd>Ingenieur</dd><dt>Hobby</dt><dd>Ich reise gern.</dd></dl>' +
+      '<p>Во второй части: Wie heißt du? Wie alt bist du? Woher kommst du? Wo wohnst du? Was machst du gern?</p>' },
+
+  { type: 'write', phase: 'festigen', time: '6 мин',
+    title: 'Übersetze',
+    task: 'Переведи на немецкий.',
+    items: [
+      { q: 'Откуда ты?', answers: ['Woher kommst du?', 'Woher bist du?', 'Wo kommst du her?'] },
+      { q: 'Где Вы живёте?', answers: ['Wo wohnen Sie?', 'Wo leben Sie?'] },
+      { q: 'Сколько ему лет?', answers: ['Wie alt ist er?'] },
+      { q: 'Куда вы (ihr) идёте?', answers: ['Wohin geht ihr?', 'Wo geht ihr hin?'] },
+      { q: 'Кто это?', answers: ['Wer ist das?'] },
+      { q: 'Как долго ты здесь работаешь?', answers: ['Wie lange arbeitest du hier?', 'Wie lange arbeitest du schon hier?'] },
+      { q: 'Что ты делаешь сегодня?', answers: ['Was machst du heute?'] }
+    ] },
+
+  /* ---------------- ZIEL ---------------- */
+  { type: 'choice', phase: 'ziel', time: '4 мин',
+    title: 'Mini-Test',
+    task: '8 вопросов. Отвечай сама, без подсказок.',
+    items: [
+      { q: 'Как спросить «Откуда Вы?»', options: ['Woher kommen Sie?', 'Wo kommen Sie?', 'Woher Sie kommen?'], answer: 'Woher kommen Sie?' },
+      { q: '70 =', options: ['siebzig', 'siebenzig', 'sechzig'], answer: 'siebzig' },
+      { q: 'Какой вопрос правильный?', options: ['Wo arbeitest du?', 'Wo du arbeitest?', 'Arbeitest wo du?'], answer: 'Wo arbeitest du?' },
+      { q: 'Du ___ viel. (arbeiten)', options: ['arbeitest', 'arbeitst', 'arbeitet'], answer: 'arbeitest' },
+      { q: '45 =', options: ['fünfundvierzig', 'vierundfünfzig', 'fünfzigvier'], answer: 'fünfundvierzig' },
+      { q: '___ gehst du? — Nach Hause.', options: ['Wohin', 'Wo', 'Woher'], answer: 'Wohin' },
+      { q: '«Wie alt bist du?» значит …', options: ['Сколько тебе лет?', 'Как тебя зовут?', 'Как дела?'], answer: 'Сколько тебе лет?' },
+      { q: '16 =', options: ['sechzehn', 'sechszehn', 'sechzig'], answer: 'sechzehn' }
+    ] },
+
+  { type: 'result' }
+  ]
+});
+</script>
+</body>
+</html>

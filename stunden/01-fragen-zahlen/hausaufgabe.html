@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e6">
+<title>Hausaufgabe 01 · Fragen &amp; Zahlen · Kompass Deutsch</title>
+<link rel="icon" href="../../assets/kompass.svg">
+<link rel="stylesheet" href="../../assets/kompass.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="../../assets/kompass.js"></script>
+<script>
+Kompass.start({
+  id: '01-fragen-zahlen', nr: '01', part: 'ha',
+  title: 'Fragen & Zahlen bis 100',
+  slides: [
+
+  { type: 'start', phase: 'start',
+    title: 'Hausaufgabe 01',
+    html: '<p class="lead">Fragen &amp; Zahlen bis 100 · примерно <b>20 минут</b></p>' +
+      '<ul class="goals"><li>Сначала просмотри памятку и карточки.</li>' +
+      '<li>Потом 6 заданий. Если ошибёшься, исправь и проверь ещё раз.</li>' +
+      '<li>В конце нажми <b>«Отправить результат»</b> и отправь его в WhatsApp.</li></ul>' +
+      '<p class="task">Ответы сохраняются только на твоём телефоне.</p>' },
+
+  { type: 'text', phase: 'memo', time: '3 мин',
+    title: 'Памятка',
+    html: '<div class="rule"><b>W-вопрос:</b> W-слово → глагол → кто → остальное.<br><i>Wo wohnst du? · Was machen Sie heute?</i></div>' +
+      '<div class="rule"><b>Вопрос да/нет:</b> глагол → кто → остальное.<br><i>Wohnst du in Berlin? — Ja / Nein.</i></div>' +
+      '<div class="rule"><b>wo / woher / wohin:</b> где (in …) / откуда (aus …) / куда (nach …, ins …)</div>' +
+      '<div class="tip"><b>Числа:</b> 47 = sieben<b>und</b>vierzig, одним словом.<br>' +
+      'sech<b>zehn</b>, sech<b>zig</b> · sieb<b>zehn</b>, sieb<b>zig</b> · drei<b>ßig</b> · <b>ein</b>undzwanzig</div>' +
+      '<div class="tip"><b>Глаголы:</b> du arbeit<b>e</b>st, er find<b>e</b>t · du heiß<b>t</b>, du tanz<b>t</b></div>' },
+
+  { type: 'flash', phase: 'memo', time: '2 мин',
+    title: 'Karteikarten',
+    task: 'Нажми на карточку, чтобы перевернуть. Сначала вспомни перевод сама.',
+    cards: [['wer?', 'кто?'], ['was?', 'что?'], ['wo?', 'где?'], ['woher?', 'откуда?'], ['wohin?', 'куда?'],
+            ['wann?', 'когда?'], ['wie?', 'как?'], ['wie alt?', 'сколько лет?'], ['wie lange?', 'как долго?'], ['wie viel?', 'сколько?']] },
+
+  { type: 'choice', phase: 'ueben', time: '3 мин',
+    title: '1 · Welches W-Wort?',
+    task: 'Выбери вопросительное слово, которое подходит к ответу.',
+    items: [
+      { q: '___ wohnst du? — In München.', options: ['Wo', 'Woher', 'Wohin'], answer: 'Wo', hint: '«in München» — где?' },
+      { q: '___ kommt Herr Klein? — Aus Berlin.', options: ['Woher', 'Wo', 'Wer'], answer: 'Woher', hint: '«aus Berlin» — откуда?' },
+      { q: '___ machst du am Abend? — Ich lerne Deutsch.', options: ['Was', 'Wie', 'Wann'], answer: 'Was' },
+      { q: '___ geht ihr? — Nach Hause.', options: ['Wohin', 'Wo', 'Woher'], answer: 'Wohin', hint: '«nach Hause» — домой. Куда?' },
+      { q: '___ singt so gut? — Das ist Maria.', options: ['Wer', 'Was', 'Wie'], answer: 'Wer' },
+      { q: '___ kommst du? — Heute am Abend.', options: ['Wann', 'Woher', 'Wie'], answer: 'Wann', hint: '«heute am Abend» = сегодня вечером. Когда?' },
+      { q: '___ ist das Wetter? — Gut.', options: ['Wie', 'Was', 'Wo'], answer: 'Wie' },
+      { q: '___ alt ist Tom? — Zwölf.', options: ['Wie', 'Wann', 'Was'], answer: 'Wie' }
+    ] },
+
+  { type: 'order', phase: 'ueben', time: '3 мин',
+    title: '2 · Satzbau',
+    task: 'Собери вопрос.',
+    hint: 'W-слово → глагол → кто. Без W-слова глагол стоит первым.',
+    items: [
+      { tiles: ['wo', 'arbeitet', 'Sara'] },
+      { tiles: ['was', 'lernt', 'ihr'] },
+      { tiles: ['woher', 'kommen', 'Sie'] },
+      { tiles: ['tanzt', 'du', 'gern'] },
+      { tiles: ['wann', 'beginnt', 'der Kurs'] }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '4 мин',
+    title: '3 · Frag nach!',
+    task: 'Задай вопрос к выделенной части.',
+    hint: 'Какое W-слово отвечает на выделенное? Потом сразу глагол.',
+    items: [
+      { q: 'Ich wohne <b>in Wien</b>.', answers: ['Wo wohnst du?', 'Wo wohnen Sie?'] },
+      { q: 'Lisa kommt <b>aus Italien</b>.', answers: ['Woher kommt Lisa?', 'Woher kommt sie?', 'Wo kommt Lisa her?'] },
+      { q: 'Das ist <b>Kaffee</b>.', answers: ['Was ist das?'] },
+      { q: 'Wir gehen <b>ins Kino</b>.', answers: ['Wohin geht ihr?', 'Wohin gehen Sie?', 'Wo geht ihr hin?'] },
+      { q: 'Ben ist <b>30</b>.', answers: ['Wie alt ist Ben?', 'Wie alt ist er?'] }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '3 мин', digits: true,
+    title: '4 · Welche Zahl?',
+    task: 'Прочитай слово и напиши число <b>цифрами</b>.',
+    placeholder: 'цифрами…',
+    hint: 'Читай с конца: десятки стоят в конце слова, единицы — в начале.',
+    items: [
+      { q: 'dreiundachtzig', answers: ['83'] },
+      { q: 'siebzehn', answers: ['17'] },
+      { q: 'zweiundfünfzig', answers: ['52'] },
+      { q: 'sechzig', answers: ['60'] },
+      { q: 'neunundvierzig', answers: ['49'] },
+      { q: 'elf', answers: ['11'] }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '3 мин',
+    title: '5 · Zahlen schreiben',
+    task: 'Напиши число словом.',
+    placeholder: 'словом…',
+    hint: 'Единицы + und + десятки, одним словом. Вспомни ловушки из памятки.',
+    items: [
+      { q: '<b>12</b>', answers: ['zwölf'] },
+      { q: '<b>26</b>', answers: ['sechsundzwanzig'] },
+      { q: '<b>33</b>', answers: ['dreiunddreißig'] },
+      { q: '<b>57</b>', answers: ['siebenundfünfzig'] },
+      { q: '<b>61</b>', answers: ['einundsechzig'] },
+      { q: '<b>100</b>', answers: ['hundert', 'einhundert'] }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '2 мин',
+    title: '6 · Die Endung',
+    task: 'Впиши окончание глагола.',
+    hint: '-t/-d в основе → +e (du antwort<b>e</b>st). -s/-ß/-z → у du только -t.',
+    items: [
+      { text: 'Du antwort[est] richtig.' },
+      { text: 'Wo arbeit[et] Anna?' },
+      { text: 'Ihr tanz[t] sehr gut.' },
+      { text: 'Du sitz[t] hier.' },
+      { text: 'Er find[et] das gut.' },
+      { text: 'Wie heiß[t] ihr?' }
+    ] },
+
+  { type: 'write', phase: 'festigen', time: '4 мин',
+    title: '7 · Übersetze',
+    task: 'Переведи на немецкий.',
+    items: [
+      { q: 'Как тебя зовут?', answers: ['Wie heißt du?'] },
+      { q: 'Откуда Вы?', answers: ['Woher kommen Sie?', 'Woher sind Sie?', 'Wo kommen Sie her?'] },
+      { q: 'Где работает Анна?', answers: ['Wo arbeitet Anna?'] },
+      { q: 'Сколько тебе лет?', answers: ['Wie alt bist du?'] },
+      { q: 'Что вы (ihr) учите?', answers: ['Was lernt ihr?'] },
+      { q: 'Когда ты работаешь?', answers: ['Wann arbeitest du?'] }
+    ] },
+
+  { type: 'result' }
+  ]
+});
+</script>
+</body>
+</html>
