@@ -114,8 +114,8 @@
       scoreEl, modeBtn);
     var bar = h('i');
     var stage = h('main', { class: 'stage' });
-    var prev = h('button', { class: 'btn ghost', type: 'button', onclick: function () { go(cur - 1); } }, '← Назад');
-    var next = h('button', { class: 'btn', type: 'button', onclick: function () { go(cur + 1); } }, 'Далее →');
+    var prev = h('button', { class: 'btn ghost', type: 'button', onclick: function () { go(cur - 1); } }, '◀ Назад');
+    var next = h('button', { class: 'btn', type: 'button', onclick: function () { go(cur + 1); } }, 'Далее ▶');
     var count = h('span', { class: 'count' });
     app.append(top, h('div', { class: 'progress' }, bar), stage, h('nav', { class: 'nav' }, prev, count, next));
 
@@ -222,7 +222,7 @@
           h('div', { class: 'bar' }, h('i', { style: 'width:' + (b.max ? ok * 100 / b.max : 0) + '%' }))));
       });
       var m = mistakes();
-      var mist = h('div', { class: 'card mist' }, h('h3', null, m.length ? 'Над этим поработать' : 'Ошибок нет 🎉'));
+      var mist = h('div', { class: 'card mist' }, h('h3', null, m.length ? 'Над этим поработать' : 'Ошибок нет!'));
       if (m.length) {
         var ul = h('ul');
         m.forEach(function (x) { ul.append(h('li', null, x.q + ' → ', h('span', { class: 'c' }, x.correct))); });
@@ -234,7 +234,7 @@
         if (navigator.share) {
           navigator.share({ title: 'Kompass Deutsch · Stunde ' + L.nr, text: text }).catch(function () { });
         } else copy(text, fbk);
-      } }, '📤 Отправить результат');
+      } }, 'Отправить результат');
       var copyBtn = h('button', { class: 'btn ghost', type: 'button', onclick: function () { copy(shareText(), fbk); } }, 'Скопировать');
       var dlBtn = h('button', { class: 'btn ghost', type: 'button', onclick: function () {
         save();
@@ -529,9 +529,9 @@
     var app = document.getElementById('app'); app.className = 'home';
     var recs = records();
     var stage = h('main', { class: 'stage' });
-    stage.append(h('div', { class: 'hero-home' }, h('img', { src: 'assets/kompass.svg', alt: '' }), h('h1', null, 'Kompass Deutsch'),
-      h('p', { class: 'sub' }, 'Немецкий шаг за шагом: занятия и домашние задания.')));
-    stage.append(h('div', { class: 'actions', style: 'justify-content:center' }, h('a', { class: 'btn ghost', href: 'fortschritt.html' }, '📈 Мой прогресс')));
+    stage.append(h('div', { class: 'hero-home' }, h('img', { src: 'assets/kompass.svg', alt: '' }), h('span', { class: 'kicker' }, 'Немецкий · шаг за шагом'), h('h1', null, 'Kompass Deutsch'),
+      h('p', { class: 'sub' }, 'Занятия и домашние задания.')));
+    stage.append(h('div', { class: 'actions', style: 'justify-content:center' }, h('a', { class: 'btn ghost', href: 'fortschritt.html' }, 'Мой прогресс')));
     kurs.slice().reverse().forEach(function (k) {
       var base = 'stunden/' + k.id + '/';
       stage.append(h('article', { class: 'card lesson' },
@@ -550,8 +550,8 @@
     var app = document.getElementById('app'); app.className = 'home';
     var recs = records();
     var stage = h('main', { class: 'stage' });
-    stage.append(h('a', { class: 'logo', href: './', style: 'display:inline-flex;gap:.4rem;align-items:center;text-decoration:none;font-family:var(--serif);font-weight:700' },
-      h('img', { src: 'assets/kompass.svg', alt: '', style: 'width:28px' }), 'Kompass Deutsch'));
+    stage.append(h('a', { class: 'backlink', href: './' },
+      h('img', { src: 'assets/kompass.svg', alt: '' }), 'Kompass Deutsch'));
     stage.append(h('h1', null, 'Мой прогресс'));
     var all = [];
     kurs.forEach(function (k) { ['stunde', 'ha'].forEach(function (p) { var b = best(recs[k.id + ':' + p]); if (b && b.pct != null) all.push(b.pct); }); });
@@ -582,7 +582,7 @@
       return lines.join('\n');
     }
     stage.append(h('div', { class: 'actions' },
-      h('button', { class: 'btn brass', type: 'button', onclick: function () { var t = summary(); if (navigator.share) navigator.share({ title: 'Kompass Deutsch', text: t }).catch(function () { }); else copy(t, fbk); } }, '📤 Отправить прогресс'),
+      h('button', { class: 'btn brass', type: 'button', onclick: function () { var t = summary(); if (navigator.share) navigator.share({ title: 'Kompass Deutsch', text: t }).catch(function () { }); else copy(t, fbk); } }, 'Отправить прогресс'),
       h('button', { class: 'btn ghost', type: 'button', onclick: function () {
         var blob = new Blob([JSON.stringify(recs, null, 2)], { type: 'application/json' });
         var a = h('a', { href: URL.createObjectURL(blob), download: 'kompass-fortschritt-' + new Date().toISOString().slice(0, 10) + '.json' });
