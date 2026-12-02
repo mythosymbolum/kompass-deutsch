@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e6">
+<title>Hausaufgabe 00 · Verben &amp; Wortschatz · Kompass Deutsch</title>
+<link rel="icon" href="../../assets/kompass.svg">
+<link rel="stylesheet" href="../../assets/kompass.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="../../assets/kompass.js"></script>
+<script>
+Kompass.start({
+  id: '00-verben-wortschatz', nr: '00', part: 'ha',
+  title: 'Verben & Wortschatz',
+  slides: [
+
+  { type: 'start', phase: 'start',
+    title: 'Hausaufgabe 00',
+    html: '<p class="lead">Verben &amp; Wortschatz · примерно <b>20 минут</b></p>' +
+      '<ul class="goals"><li>Сначала просмотри памятку и карточки.</li>' +
+      '<li>Потом 6 заданий. Если ошибёшься, исправь и проверь ещё раз.</li>' +
+      '<li>В конце нажми <b>«Отправить результат»</b> и отправь его мне.</li></ul>' +
+      '<p class="task">Ответы сохраняются только на твоём телефоне.</p>' },
+
+  { type: 'text', phase: 'memo', time: '3 мин',
+    title: 'Памятка',
+    html: '<div class="rule"><b>Окончания:</b> ich -e · du -st · er/sie/es -t · wir -en · ihr -t · sie/Sie -en<br>' +
+      '<i>ich lerne · du lernst · er lernt · wir lernen · ihr lernt · sie lernen</i></div>' +
+      '<div class="rule"><b>sein:</b> ich bin · du bist · er ist · wir sind · ihr seid · sie/Sie sind</div>' +
+      '<div class="rule"><b>Глагол второй:</b> Ich spiele heute Tennis. → <b>Heute spiele ich</b> Tennis.</div>' +
+      '<div class="rule"><b>Вопрос да/нет:</b> глагол первый. <i>Kochst du gern? — Ja, ich koche gern. / Nein, ich koche nicht gern.</i></div>' +
+      '<div class="tip"><b>sie</b> = она (глагол на -t) · <b>sie</b> = они (на -en) · <b>Sie</b> = Вы (на -en)</div>' },
+
+  { type: 'flash', phase: 'memo', time: '3 мин',
+    title: 'Karteikarten',
+    task: 'Нажми на карточку, чтобы перевернуть. Сначала вспомни перевод сама.',
+    cards: [['leben', 'жить'], ['suchen', 'искать'], ['stehen', 'стоять'], ['kaufen', 'покупать'], ['verstehen', 'понимать'],
+            ['beginnen', 'начинать'], ['schwimmen', 'плавать'], ['besuchen', 'посещать'], ['ledig', 'не женат / не замужем'],
+            ['verheiratet', 'женат / замужем'], ['momentan', 'в настоящее время'], ['aber', 'но'], ['natürlich', 'конечно'],
+            ['freundlich', 'дружелюбный'], ['in der Freizeit', 'в свободное время']] },
+
+  { type: 'match', phase: 'ueben', time: '3 мин',
+    title: '1 · Wörter',
+    task: 'Найди пары.',
+    pairs: [['fragen', 'спрашивать'], ['sagen', 'говорить'], ['singen', 'петь'], ['kochen', 'готовить'],
+            ['hören', 'слушать'], ['schreiben', 'писать'], ['gehen', 'идти'], ['kommen', 'приходить']] },
+
+  { type: 'gap', phase: 'ueben', time: '4 мин',
+    title: '2 · Endungen',
+    task: 'Допиши окончание глагола.',
+    hint: 'e · st · t · en · t · en. Сначала найди, кто делает: ich, du, er …',
+    items: [
+      { text: 'Ich kauf[e] Brot.' },
+      { text: 'Du such[st] die Bank.' },
+      { text: 'Paul trink[t] Saft.' },
+      { text: 'Wir versteh[en] alles.' },
+      { text: 'Ihr sing[t] sehr gut.' },
+      { text: 'Sie (они) komm[en] aus Russland.' },
+      { text: 'Sie (она) schreib[t] E-Mails.' },
+      { text: 'Du hör[st] gern Musik.' }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '3 мин',
+    title: '3 · sein',
+    task: 'Впиши форму глагола <b>sein</b>.',
+    hint: 'ich bin · du bist · er ist · wir sind · ihr seid · sie/Sie sind',
+    items: [
+      { text: 'Wir [sind] in Spanien.' },
+      { text: '[Bist] du Schülerin?' },
+      { text: 'Ihr [seid] sehr freundlich.' },
+      { text: 'Herr Braun [ist] verheiratet.' },
+      { text: 'Ich [bin] 13 Jahre alt.' },
+      { text: 'Paul und Jan [sind] in Finnland.', hint: 'Paul und Jan = они.' }
+    ] },
+
+  { type: 'order', phase: 'ueben', time: '4 мин',
+    title: '4 · Satzbau',
+    task: 'Собери предложение. Начни со слова, которое отмечено.',
+    hint: 'Глагол всегда на 2-м месте. В вопросе «да / нет» глагол первый.',
+    items: [
+      { q: 'Начни с <b>heute</b>', tiles: ['heute', 'kocht', 'Mama', 'Suppe'], punct: '.' },
+      { q: 'Начни с <b>am Morgen</b>', tiles: ['am Morgen', 'gehen', 'wir', 'in die Schule'], punct: '.' },
+      { q: 'Начни с <b>im Sommer</b>', tiles: ['im Sommer', 'spiele', 'ich', 'Fußball'], punct: '.' },
+      { q: 'Начни с <b>jetzt</b>', tiles: ['jetzt', 'lernt', 'Felix', 'Spanisch'], punct: '.' },
+      { q: 'Вопрос «да / нет»', tiles: ['schwimmst', 'du', 'gern'], punct: '?' }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '3 мин',
+    title: '5 · Und er? — Er … auch.',
+    task: 'Ответь по образцу: <i>Ich koche. Und er?</i> → <b>Er kocht auch.</b>',
+    hint: 'Поменяй окончание под новое местоимение и добавь «auch».',
+    items: [
+      { q: 'Ich singe. Und sie (она)?', answers: ['Sie singt auch.'] },
+      { q: 'Ich lerne Deutsch. Und du?', answers: ['Ich lerne auch Deutsch.', 'Ich lerne Deutsch auch.'], hint: 'Вопрос «а ты?» → ответ про себя: Ich …' },
+      { q: 'Er schwimmt. Und wir?', answers: ['Wir schwimmen auch.'] },
+      { q: 'Wir fragen viel. Und ihr?', answers: ['Wir fragen auch viel.'], hint: '«А вы?» → отвечаем «мы»: Wir …' },
+      { q: 'Ich verstehe alles. Und Anna?', answers: ['Anna versteht auch alles.', 'Sie versteht auch alles.'] }
+    ] },
+
+  { type: 'write', phase: 'festigen', time: '4 мин',
+    title: '6 · Übersetze',
+    task: 'Переведи на немецкий.',
+    items: [
+      { q: 'Привет! Меня зовут Мия.', answers: ['Hallo! Ich heiße Mia.'] },
+      { q: 'Я ученица.', answers: ['Ich bin Schülerin.'] },
+      { q: 'Ты любишь готовить?', answers: ['Kochst du gern?'] },
+      { q: 'В свободное время я слушаю музыку.', answers: ['In der Freizeit höre ich Musik.'] },
+      { q: 'Он учит английский.', answers: ['Er lernt Englisch.'] },
+      { q: 'Мы идём в кино.', answers: ['Wir gehen ins Kino.'] }
+    ] },
+
+  { type: 'result' }
+  ]
+});
+</script>
+</body>
+</html>

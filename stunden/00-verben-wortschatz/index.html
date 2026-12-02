@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e6">
+<title>Stunde 00 · Verben &amp; Wortschatz · Kompass Deutsch</title>
+<link rel="icon" href="../../assets/kompass.svg">
+<link rel="stylesheet" href="../../assets/kompass.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="../../assets/kompass.js"></script>
+<script>
+Kompass.start({
+  id: '00-verben-wortschatz', nr: '00', part: 'stunde',
+  title: 'Verben & Wortschatz',
+  next: {
+    title: 'Hausaufgabe · домашнее задание',
+    text: 'Около 20 минут. Сделай его до следующего занятия.',
+    href: 'hausaufgabe.html', button: 'Открыть домашнее задание →',
+    qr: '../../qr/00-verben-wortschatz-ha.png'
+  },
+  slides: [
+
+  /* ---------------- START ---------------- */
+  { type: 'start', phase: 'start',
+    title: 'Verben &amp; Wortschatz',
+    qr: '../../qr/00-verben-wortschatz.png', qrText: 'Открой занятие на телефоне',
+    html: '<p class="lead">Stunde 00 · повторение Lektion 1 · <i>Vorstellung</i></p>' +
+      '<p><b>Сегодня ты:</b></p><ul class="goals">' +
+      '<li>вспоминаешь <b>глаголы</b> и слова из Lektion 1: приветствия, «о себе», свободное время;</li>' +
+      '<li>без ошибок спрягаешь глаголы и <b>sein</b>: ich bin, du bist …;</li>' +
+      '<li>ставишь глагол на <b>2-е место</b>, даже когда предложение начинается не с «я»;</li>' +
+      '<li>задаёшь вопрос «да / нет» и отвечаешь: <i>Ja, ich koche gern.</i></li></ul>' },
+
+  /* ---------------- AUFWÄRMEN ---------------- */
+  { type: 'flash', phase: 'warm', time: '5 мин',
+    title: '18 Verben',
+    task: 'Скажи перевод вслух, потом переверни карточку и проверь себя.',
+    cards: [['leben', 'жить'], ['fragen', 'спрашивать'], ['beginnen', 'начинать'], ['suchen', 'искать'],
+            ['gehen', 'идти'], ['stehen', 'стоять'], ['kommen', 'приходить'], ['schreiben', 'писать'],
+            ['kaufen', 'покупать'], ['sagen', 'говорить, сказать'], ['trinken', 'пить'], ['hören', 'слушать'],
+            ['spielen', 'играть'], ['singen', 'петь'], ['kochen', 'готовить (еду)'], ['schwimmen', 'плавать'],
+            ['lernen', 'учить'], ['verstehen', 'понимать']] },
+
+  { type: 'match', phase: 'warm', time: '3 мин',
+    title: 'Hallo &amp; Tschüs',
+    task: 'Приветствия, прощания и вежливые слова.',
+    pairs: [['Guten Morgen!', 'Доброе утро!'], ['Guten Abend!', 'Добрый вечер!'], ['Gute Nacht!', 'Спокойной ночи!'],
+            ['Auf Wiedersehen!', 'До свидания!'], ['Tschüs!', 'Пока!'], ['Entschuldigung!', 'Извините!'],
+            ['Wie bitte?', 'Что, простите?'], ['Sehr angenehm!', 'Очень приятно!'], ['Danke!', 'Спасибо!']] },
+
+  /* ---------------- THEORIE ---------------- */
+  { type: 'text', phase: 'theorie', time: '3 мин',
+    title: 'Personalpronomen',
+    html: '<table class="t"><thead><tr><th></th><th>ед. число</th><th>мн. число</th></tr></thead><tbody>' +
+      '<tr><td>1</td><td><b>ich</b> — я</td><td><b>wir</b> — мы</td></tr>' +
+      '<tr><td>2</td><td><b>du</b> — ты</td><td><b>ihr</b> — вы (несколько друзей)</td></tr>' +
+      '<tr><td>3</td><td><b>er</b> — он · <b>sie</b> — она · <b>es</b> — оно</td><td><b>sie</b> — они</td></tr>' +
+      '<tr><td></td><td colspan="2"><b>Sie</b> — Вы (вежливо, одному или многим)</td></tr></tbody></table>' +
+      '<div class="rule"><b>ihr</b> — тем, с кем каждый по отдельности на «ты».<br><b>Sie</b> — вежливо, всегда с большой буквы, глагол как у «они».</div>' +
+      '<div class="tip">sie wohn<b>t</b> = она · sie wohn<b>en</b> = они · <b>S</b>ie wohn<b>en</b> = Вы</div>' },
+
+  { type: 'text', phase: 'theorie', time: '4 мин',
+    title: 'Präsens: окончания',
+    task: 'Отрезаем <b>-en</b>, к основе добавляем окончание.',
+    html: '<div class="bignum">mach<em>en</em> → mach-<small>основа + окончание</small></div>' +
+      '<table class="t"><thead><tr><th></th><th>окончание</th><th>machen</th><th>lernen</th></tr></thead><tbody>' +
+      '<tr><td>ich</td><td><b>-e</b></td><td>mache</td><td>lerne</td></tr>' +
+      '<tr><td>du</td><td><b>-st</b></td><td>machst</td><td>lernst</td></tr>' +
+      '<tr><td>er / sie / es</td><td><b>-t</b></td><td>macht</td><td>lernt</td></tr>' +
+      '<tr><td>wir</td><td><b>-en</b></td><td>machen</td><td>lernen</td></tr>' +
+      '<tr><td>ihr</td><td><b>-t</b></td><td>macht</td><td>lernt</td></tr>' +
+      '<tr><td>sie / Sie</td><td><b>-en</b></td><td>machen</td><td>lernen</td></tr></tbody></table>' +
+      '<div class="rule">Запоминалка: <b>e · st · t · en · t · en</b>.<br>У <b>wir</b> и <b>sie/Sie</b> форма как в словаре.</div>' +
+      '<div class="tip">Основа на <b>-t</b>: du arbeit<b>e</b>st, er arbeit<b>e</b>t. Основа на <b>-ß</b>: du heiß<b>t</b>.</div>' },
+
+  { type: 'text', phase: 'theorie', time: '3 мин',
+    title: 'Особый глагол: <i>sein</i>',
+    task: '<b>sein</b> (быть) не подчиняется правилу, его просто запоминаем.',
+    html: '<table class="t"><thead><tr><th>ед. число</th><th>мн. число</th></tr></thead><tbody>' +
+      '<tr><td>ich <b>bin</b></td><td>wir <b>sind</b></td></tr>' +
+      '<tr><td>du <b>bist</b></td><td>ihr <b>seid</b></td></tr>' +
+      '<tr><td>er / sie / es <b>ist</b></td><td>sie / Sie <b>sind</b></td></tr></tbody></table>' +
+      '<p class="ex">Ich bin Schülerin. · Ich bin 13 Jahre alt. · Wir sind in Ingolstadt.</p>' +
+      '<div class="tip">По-русски «быть» пропускаем: «Я ученица». По-немецки — никогда: <b>Ich bin</b> Schülerin.</div>' +
+      '<div class="tip">Не путать: <b>ihr seid</b> и <b>sie sind</b>.</div>' },
+
+  { type: 'text', phase: 'theorie', time: '4 мин',
+    title: 'Wortstellung: глагол на 2-м месте',
+    html: '<h3>Прямой порядок</h3>' +
+      '<div class="chips"><span class="s">Ich<small>1 · кто</small></span><span class="v">spiele<small>2 · глагол</small></span><span>am Abend Gitarre.</span></div>' +
+      '<h3>Обратный порядок</h3>' +
+      '<div class="chips"><span class="w">Am Abend<small>1 · что-то другое</small></span><span class="v">spiele<small>2 · глагол</small></span><span class="s">ich<small>3 · кто</small></span><span>Gitarre.</span></div>' +
+      '<div class="chips"><span class="w">Jetzt<small>1</small></span><span class="v">ist<small>2</small></span><span class="s">Anna<small>3</small></span><span>Lehrerin.</span></div>' +
+      '<div class="rule">Глагол в повествовательном предложении <b>всегда на 2-м месте</b>. Если первое место занято, «кто» встаёт <b>сразу после глагола</b>.</div>' +
+      '<div class="tip">Как по-русски нельзя: «Am Abend <s>ich spiele</s>…» ✗ → <b>Am Abend spiele ich</b> ✓</div>' },
+
+  { type: 'text', phase: 'theorie', time: '3 мин',
+    title: 'Ja / Nein + <i>gern</i>',
+    html: '<h3>Вопрос без W-слова: глагол первый</h3>' +
+      '<div class="chips"><span class="v">Spielst<small>1 · глагол</small></span><span class="s">du<small>2</small></span><span>Fußball?</span></div>' +
+      '<p class="ex">— Ja, ich spiele Fußball. <span class="ru">/</span> — Nein, ich spiele Tennis.</p>' +
+      '<h3>gern — охотно, с удовольствием</h3>' +
+      '<p>По-немецки не «люблю петь», а «пою охотно»:</p>' +
+      '<p class="ex">Ich singe <b>gern</b>. — Я люблю петь.<br>Kochst du <b>gern</b>? — Ja, ich koche gern. / Nein, ich koche <b>nicht gern</b>.</p>' +
+      '<div class="tip"><b>auch</b> — тоже: Ich koche. Und er? — Er kocht <b>auch</b>.</div>' },
+
+  /* ---------------- ÜBEN ---------------- */
+  { type: 'choice', phase: 'ueben', time: '4 мин',
+    title: 'Welche Form?',
+    task: 'Выбери правильную форму глагола.',
+    items: [
+      { q: 'Ich ___ in München.', options: ['lebe', 'lebst', 'lebt'], answer: 'lebe', explain: 'ich → <b>-e</b>' },
+      { q: 'Du ___ gut.', options: ['singst', 'singt', 'singe'], answer: 'singst', explain: 'du → <b>-st</b>' },
+      { q: 'Er ___ das Hotel.', options: ['sucht', 'suchst', 'suchen'], answer: 'sucht', explain: 'er/sie/es → <b>-t</b>' },
+      { q: 'Wir ___ Milch.', options: ['kaufen', 'kauft', 'kaufst'], answer: 'kaufen', explain: 'wir → <b>-en</b>' },
+      { q: 'Ihr ___ alles.', options: ['versteht', 'verstehen', 'verstehst'], answer: 'versteht', hint: 'ihr → <b>-t</b>, как у er.' },
+      { q: 'Sie (они) ___ Saft.', options: ['trinken', 'trinkt', 'trinke'], answer: 'trinken', hint: '«они» → <b>-en</b>.' },
+      { q: 'Sie (она) ___ schnell.', options: ['geht', 'gehen', 'gehst'], answer: 'geht', hint: '«она» → <b>-t</b>.' },
+      { q: 'Das Konzert ___.', options: ['beginnt', 'beginnen', 'beginnst'], answer: 'beginnt', hint: 'das Konzert = <b>es</b> → <b>-t</b>.' }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '4 мин',
+    title: 'sein: bin, bist, ist …',
+    task: 'Впиши форму глагола <b>sein</b>.',
+    hint: 'ich bin · du bist · er ist · wir sind · ihr seid · sie/Sie sind',
+    items: [
+      { text: 'Ich [bin] in Ingolstadt.' },
+      { text: 'Du [bist] sehr sportlich.' },
+      { text: 'Lukas [ist] Student.' },
+      { text: 'Wir [sind] Freundinnen.' },
+      { text: 'Ihr [seid] in Wien.' },
+      { text: 'Frau Klein, [sind] Sie Lehrerin?' }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '5 мин',
+    title: 'Verb + Endung',
+    task: 'Впиши глагол из скобок в правильной форме.',
+    hint: 'Отрежь -en и добавь окончание: e · st · t · en · t · en.',
+    items: [
+      { text: 'Wir [lernen] Deutsch. <i>(lernen)</i>' },
+      { text: 'Mia [schreibt] E-Mails. <i>(schreiben)</i>' },
+      { text: 'Du [schwimmst] sehr gut. <i>(schwimmen)</i>' },
+      { text: 'Ich [stehe] hier. <i>(stehen)</i>' },
+      { text: 'Ihr [kocht] Suppe. <i>(kochen)</i>' },
+      { text: 'Du [arbeitest] viel. <i>(arbeiten)</i>', hint: 'Основа на <b>-t</b>: du arbeit<b>e</b>st.' },
+      { text: 'Woher [kommen] Sie? <i>(kommen)</i>' }
+    ] },
+
+  { type: 'match', phase: 'ueben', time: '3 мин',
+    title: 'In der Freizeit',
+    task: 'Что делают в свободное время? Найди пары.',
+    pairs: [['Klavier spielen', 'играть на пианино'], ['Sport machen', 'заниматься спортом'], ['ins Kino gehen', 'ходить в кино'],
+            ['Freunde besuchen', 'навещать друзей'], ['am Computer sitzen', 'сидеть за компьютером'], ['im Internet surfen', '«сидеть» в интернете'],
+            ['Musik hören', 'слушать музыку'], ['zweimal pro Woche', 'дважды в неделю']] },
+
+  { type: 'order', phase: 'ueben', time: '5 мин',
+    title: 'Satzbau: глагол второй',
+    task: 'Собери предложение. Начни со слова, которое отмечено.',
+    hint: 'Глагол на 2-м месте. Если первое место занято, «кто» идёт сразу после глагола.',
+    items: [
+      { q: 'Начни с <b>ich</b>', tiles: ['ich', 'lebe', 'jetzt', 'in Hamburg'], punct: '.', alts: [['ich', 'lebe', 'in Hamburg', 'jetzt']] },
+      { q: 'Начни с <b>jetzt</b>', tiles: ['jetzt', 'lebe', 'ich', 'in Hamburg'], punct: '.' },
+      { q: 'Начни с <b>am Abend</b>', tiles: ['am Abend', 'surft', 'Felix', 'im Internet'], punct: '.' },
+      { q: 'Начни с <b>in der Freizeit</b>', tiles: ['in der Freizeit', 'gehen', 'wir', 'ins Kino'], punct: '.' },
+      { q: 'Начни с <b>momentan</b>', tiles: ['momentan', 'ist', 'Anna', 'Hausfrau'], punct: '.' },
+      { q: 'Вопрос «да / нет»', tiles: ['spielst', 'du', 'gern', 'Gitarre'], punct: '?' }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '4 мин',
+    title: 'Umstellen: переставь',
+    task: 'Начни предложение с выделенных слов. Напиши всё предложение.',
+    hint: 'Выделенное → глагол → кто → остальное.',
+    items: [
+      { q: 'Ich koche <b>heute</b>.', answers: ['Heute koche ich.'] },
+      { q: 'Wir spielen <b>am Abend</b> Tennis.', answers: ['Am Abend spielen wir Tennis.'] },
+      { q: 'Max ist <b>jetzt</b> in Berlin.', answers: ['Jetzt ist Max in Berlin.'] },
+      { q: 'Du besuchst <b>zweimal pro Woche</b> einen Deutschkurs.', answers: ['Zweimal pro Woche besuchst du einen Deutschkurs.'] },
+      { q: 'Lena hört <b>in der Freizeit</b> Musik.', answers: ['In der Freizeit hört Lena Musik.'] }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '4 мин',
+    title: 'Ja oder Nein?',
+    task: 'Ответь полным предложением. Слово в скобках подсказывает: <b>Ja</b> или <b>Nein</b>.',
+    hint: 'Вопрос на «du» — ответ на «ich»: Kochst du …? → Ja, ich koche …',
+    items: [
+      { q: 'Kochst du gern? <i>(Ja)</i>', answers: ['Ja, ich koche gern.'] },
+      { q: 'Singst du gern? <i>(Nein)</i>', answers: ['Nein, ich singe nicht gern.'] },
+      { q: 'Lernst du Deutsch? <i>(Ja)</i>', answers: ['Ja, ich lerne Deutsch.'] },
+      { q: 'Bist du Schülerin? <i>(Ja)</i>', answers: ['Ja, ich bin Schülerin.'] },
+      { q: 'Schwimmen Sie gern? <i>(Nein)</i>', answers: ['Nein, ich schwimme nicht gern.'], hint: 'Вопрос на «Sie» к одному человеку → ответ на «ich».' }
+    ] },
+
+  { type: 'diktat', phase: 'ueben', time: '4 мин',
+    title: 'Lehrer-Diktat: Verben',
+    task: 'Я говорю по-русски, например «ты учишь». Ты пишешь по-немецки: «du lernst».',
+    label: 'Форма', placeholder: 'например: du lernst', digits: false,
+    items: [
+      { say: 'мы поём → wir singen', answers: ['wir singen'] },
+      { say: 'он понимает → er versteht', answers: ['er versteht'] },
+      { say: 'вы (ihr) есть → ihr seid', answers: ['ihr seid'] },
+      { say: 'ты покупаешь → du kaufst', answers: ['du kaufst'] },
+      { say: 'она спрашивает → sie fragt', answers: ['sie fragt'] },
+      { say: 'я есть → ich bin', answers: ['ich bin'] }
+    ] },
+
+  /* ---------------- FESTIGEN ---------------- */
+  { type: 'speak', phase: 'festigen', time: '7 мин',
+    title: 'Erzähl mal: о себе',
+    task: 'Расскажи о себе 6–8 предложениями. Минимум <b>два</b> предложения начни <b>не</b> с «Ich».',
+    html: '<div class="card"><dl class="steck">' +
+      '<dt>Name</dt><dd>Ich heiße …</dd><dt>Alter</dt><dd>Ich bin … Jahre alt.</dd><dt>Herkunft</dt><dd>Ich komme aus …</dd>' +
+      '<dt>Wohnort</dt><dd>Ich lebe jetzt in …</dd><dt>Schule</dt><dd>Ich bin Schülerin.</dd><dt>Sprachen</dt><dd>Ich lerne …</dd>' +
+      '<dt>Freizeit</dt><dd>In der Freizeit … ich …</dd><dt>gern</dt><dd>Ich … gern …</dd></dl></div>',
+    hints: ['Jetzt lerne ich Deutsch.', 'In der Freizeit höre ich Musik.', 'Am Abend sitze ich oft am Computer.', 'Zweimal pro Woche mache ich Sport.', 'Ich bin sportlich und freundlich.'],
+    teacher: '<p>Следи, чтобы после <b>Jetzt / In der Freizeit / Am Abend</b> сразу шёл глагол, а потом «ich». Потом поменяйтесь: она спрашивает тебя на <b>Sie</b>: <i>Kommen Sie aus …? Spielen Sie gern …? Sind Sie …?</i></p>' },
+
+  { type: 'write', phase: 'festigen', time: '6 мин',
+    title: 'Übersetze',
+    task: 'Переведи на немецкий.',
+    items: [
+      { q: 'Я живу в Мюнхене.', answers: ['Ich lebe in München.', 'Ich wohne in München.'] },
+      { q: 'Вечером мы готовим суп.', answers: ['Am Abend kochen wir Suppe.'] },
+      { q: 'Ты хорошо плаваешь.', answers: ['Du schwimmst gut.'] },
+      { q: 'Он всё понимает.', answers: ['Er versteht alles.'] },
+      { q: 'Вы (ihr) в Берлине?', answers: ['Seid ihr in Berlin?'] },
+      { q: 'Ты любишь слушать музыку? — Да, конечно!', answers: ['Hörst du gern Musik? Ja, natürlich!', 'Hörst du gern Musik? - Ja, natürlich!', 'Hörst du gern Musik? — Ja, natürlich!'] },
+      { q: 'Я не люблю танцевать.', answers: ['Ich tanze nicht gern.'] }
+    ] },
+
+  /* ---------------- ZIEL ---------------- */
+  { type: 'choice', phase: 'ziel', time: '4 мин',
+    title: 'Mini-Test',
+    task: '8 вопросов. Отвечай сама, без подсказок.',
+    items: [
+      { q: 'ihr ___ (sein)', options: ['seid', 'sind', 'seit'], answer: 'seid' },
+      { q: 'du ___ (verstehen)', options: ['verstehst', 'versteht', 'verstehe'], answer: 'verstehst' },
+      { q: 'Какое предложение правильное?', options: ['Am Abend spiele ich Klavier.', 'Am Abend ich spiele Klavier.', 'Am Abend Klavier spiele ich.'], answer: 'Am Abend spiele ich Klavier.' },
+      { q: '«Sie kaufen Brot.» значит …', options: ['Они / Вы покупаете хлеб.', 'Она покупает хлеб.', 'Ты покупаешь хлеб.'], answer: 'Они / Вы покупаете хлеб.' },
+      { q: '«Я люблю петь» по-немецки:', options: ['Ich singe gern.', 'Ich gern singe.', 'Ich bin gern singen.'], answer: 'Ich singe gern.' },
+      { q: 'suchen =', options: ['искать', 'спрашивать', 'покупать'], answer: 'искать' },
+      { q: 'Как попрощаться с другом?', options: ['Tschüs!', 'Guten Tag!', 'Entschuldigung!'], answer: 'Tschüs!' },
+      { q: 'Вопрос «да / нет»:', options: ['Lernst du Deutsch?', 'Du lernst Deutsch?', 'Deutsch du lernst?'], answer: 'Lernst du Deutsch?' }
+    ] },
+
+  { type: 'result' }
+  ]
+});
+</script>
+</body>
+</html>

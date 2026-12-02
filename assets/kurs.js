@@ -1,6 +1,12 @@
 /* Список занятий курса. Новая Stunde = новая строка. */
 window.KURS = [
   {
+    nr: '00', id: '00-verben-wortschatz',
+    title: 'Verben & Wortschatz',
+    lektion: 'Lektion 1 · Vorstellung · повторение',
+    themen: ['Präsens: e·st·t·en·t·en', 'sein', 'Verb auf Platz 2', 'Ja/Nein-Fragen · gern', 'Wortschatz']
+  },
+  {
     nr: '01', id: '01-fragen-zahlen',
     title: 'Fragen & Zahlen bis 100',
     lektion: 'Lektion 2 · Bekanntschaft. Fragen',
