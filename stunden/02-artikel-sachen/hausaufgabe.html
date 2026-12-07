@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f3e6cc">
+<title>Hausaufgabe 02 · Der, die, das · Kompass Deutsch</title>
+<link rel="icon" href="../../assets/kompass.svg">
+<link rel="stylesheet" href="../../assets/kompass.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="../../assets/bilder.js"></script>
+<script src="../../assets/kompass.js"></script>
+<script>
+var B = window.BILD;
+function pic(k) { return '<span class="pic">' + B[k] + '</span>'; }
+
+Kompass.start({
+  id: '02-artikel-sachen', nr: '02', part: 'ha',
+  title: 'Der, die, das: Sachen',
+  slides: [
+
+  { type: 'start', phase: 'start',
+    title: 'Hausaufgabe 02',
+    html: '<p class="lead">Der, die, das: Sachen · примерно <b>20 минут</b></p>' +
+      '<ul class="goals"><li>Сначала просмотри памятку и карточки.</li>' +
+      '<li>Потом 6 заданий. Если ошибёшься, исправь и проверь ещё раз.</li>' +
+      '<li>В конце нажми <b>«Отправить результат»</b> и отправь его мне.</li></ul>' +
+      '<p class="task">Ответы сохраняются только на твоём телефоне.</p>' },
+
+  { type: 'text', phase: 'memo', time: '3 мин',
+    title: 'Памятка',
+    html: '<div class="rule"><b>Род:</b> <span class="der">der</span> (м. р.) · <span class="das">das</span> (ср. р.) · <span class="die">die</span> (ж. р.).<br>' +
+      'Учи слово сразу с артиклем: <span class="das">das Buch</span>, <span class="der">der Brief</span>, <span class="die">die Uhr</span>.</div>' +
+      '<div class="rule"><b>Новая вещь</b> → ein / eine: <i>Das ist <b>ein</b> Tisch. Das ist <b>eine</b> Lampe.</i><br>' +
+      '<b>Уже знакомая</b> → der / das / die: <i>Der Tisch ist groß. Die Lampe ist neu.</i></div>' +
+      '<div class="rule"><b>«Нет»:</b> ein → <b>kein</b>, eine → <b>keine</b>.<br><i>Nein, das ist kein Stuhl. Das ist keine Tür.</i></div>' +
+      '<div class="tip"><b>Местоимение</b> смотрит на немецкий артикль:<br>der → <b>er</b> · das → <b>es</b> · die → <b>sie</b><br>' +
+      '<i>das Buch → es ist … · die Uhr → sie ist …</i></div>' },
+
+  { type: 'flash', phase: 'memo', time: '3 мин',
+    title: 'Karteikarten',
+    task: 'Нажми на карточку, чтобы перевернуть. Сначала скажи сама слово <b>с артиклем</b>.',
+    cards: [['стол', 'der Tisch'], ['стул', 'der Stuhl'], ['шкаф', 'der Schrank'], ['ключ', 'der Schlüssel'], ['письмо', 'der Brief'],
+            ['чемодан', 'der Koffer'], ['кровать', 'das Bett'], ['книга', 'das Buch'], ['картина', 'das Bild'], ['окно', 'das Fenster'],
+            ['комната', 'das Zimmer'], ['дом', 'das Haus'], ['лампа', 'die Lampe'], ['дверь', 'die Tür'], ['часы', 'die Uhr'],
+            ['сумка', 'die Tasche'], ['квартира', 'die Wohnung'], ['газета', 'die Zeitung']] },
+
+  { type: 'choice', phase: 'ueben', time: '3 мин',
+    title: '1 · der, das oder die?',
+    task: 'Выбери артикль.',
+    items: [
+      { q: '<b>Tisch</b> · стол', options: ['der', 'das', 'die'], answer: 'der' },
+      { q: '<b>Kamera</b> · фотоаппарат', options: ['der', 'das', 'die'], answer: 'die' },
+      { q: '<b>Zimmer</b> · комната', options: ['der', 'das', 'die'], answer: 'das', hint: 'Не как в русском!' },
+      { q: '<b>Koffer</b> · чемодан', options: ['der', 'das', 'die'], answer: 'der' },
+      { q: '<b>Tür</b> · дверь', options: ['der', 'das', 'die'], answer: 'die' },
+      { q: '<b>Sofa</b> · диван', options: ['der', 'das', 'die'], answer: 'das', hint: 'Не как в русском!' },
+      { q: '<b>Zeitung</b> · газета', options: ['der', 'das', 'die'], answer: 'die', hint: 'Слова на -ung …' },
+      { q: '<b>Kuli</b> · ручка', options: ['der', 'das', 'die'], answer: 'der', hint: 'Не как в русском!' },
+      { q: '<b>Bild</b> · картина', options: ['der', 'das', 'die'], answer: 'das', hint: 'Не как в русском!' },
+      { q: '<b>Tasche</b> · сумка', options: ['der', 'das', 'die'], answer: 'die' }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '3 мин',
+    title: '2 · ein oder eine?',
+    task: 'Впиши <b>ein</b> или <b>eine</b>.',
+    hint: 'der/das → ein, die → eine. Если не помнишь род, посмотри на карточки.',
+    items: [
+      { text: 'Das ist [ein] Computer.' },
+      { text: 'Das ist [eine] Karte.' },
+      { text: 'Hier ist [ein] Haus.' },
+      { text: 'Das ist [eine] Uhr.' },
+      { text: 'Hier ist [ein] Schlüssel.' },
+      { text: 'Das ist [eine] Wohnung.' },
+      { text: 'Das ist [ein] Handy.' },
+      { text: 'Hier ist [eine] Tür.' }
+    ] },
+
+  { type: 'write', phase: 'ueben', time: '4 мин',
+    title: '3 · Was ist das?',
+    task: 'Напиши, что на картинке: <i>Das ist ein … / eine …</i>',
+    placeholder: 'Das ist …',
+    hint: 'Нужны артикль ein/eine и слово с большой буквы.',
+    items: [
+      { q: pic('bett'), answers: ['Das ist ein Bett.'] },
+      { q: pic('tasche'), answers: ['Das ist eine Tasche.'] },
+      { q: pic('auto'), answers: ['Das ist ein Auto.'] },
+      { q: pic('schrank'), answers: ['Das ist ein Schrank.'] },
+      { q: pic('kamera'), answers: ['Das ist eine Kamera.'] },
+      { q: pic('haus'), answers: ['Das ist ein Haus.'] }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '3 мин',
+    title: '4 · Nein, das ist kein …',
+    task: 'Ответь «нет» и скажи, что это на самом деле. Впиши два слова.',
+    hint: 'Сначала kein/keine, потом ein/eine. Смотри на род каждого слова.',
+    items: [
+      { text: 'Ist das ein Tisch? — Nein, das ist [kein] Tisch. Das ist [ein] Stuhl.' },
+      { text: 'Ist das eine Lampe? — Nein, das ist [keine] Lampe. Das ist [eine] Uhr.' },
+      { text: 'Ist das ein Brief? — Nein, das ist [kein] Brief. Das ist [eine] Zeitung.' },
+      { text: 'Ist das ein Fenster? — Nein, das ist [kein] Fenster. Das ist [eine] Tür.' },
+      { text: 'Ist das eine Tasche? — Nein, das ist [keine] Tasche. Das ist [ein] Koffer.' }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '3 мин',
+    title: '5 · er, es oder sie?',
+    task: 'Впиши местоимение.',
+    hint: 'der → er, das → es, die → sie. Смотри на немецкий артикль, а не на русское слово.',
+    items: [
+      { text: 'Wie ist der Schrank? — [Er] ist alt.' },
+      { text: 'Wie ist das Sofa? — [Es] ist gut.' },
+      { text: 'Wie ist die Wohnung? — [Sie] ist klein.' },
+      { text: 'Wie ist das Buch? — [Es] ist neu.' },
+      { text: 'Wie ist der Kuli? — [Er] ist billig.' },
+      { text: 'Wie ist die Uhr? — [Sie] ist gut.' },
+      { text: 'Wie ist das Fenster? — [Es] ist groß.' },
+      { text: 'Wie ist die Tasche? — [Sie] ist voll.' }
+    ] },
+
+  { type: 'write', phase: 'festigen', time: '4 мин',
+    title: '6 · Übersetze',
+    task: 'Переведи на немецкий.',
+    items: [
+      { q: 'Это кровать.', answers: ['Das ist ein Bett.'] },
+      { q: 'Кровать новая.', answers: ['Das Bett ist neu.'] },
+      { q: 'Это не дверь.', answers: ['Das ist keine Tür.'] },
+      { q: 'Где сумка?', answers: ['Wo ist die Tasche?'] },
+      { q: 'Wie ist das Bild? — Она (картина) дорогая.', answers: ['Es ist teuer.', 'Das Bild ist teuer.'], hint: 'das Bild → es.' },
+      { q: 'Комната маленькая и тёмная.', answers: ['Das Zimmer ist klein und dunkel.'] }
+    ] },
+
+  { type: 'result' }
+  ]
+});
+</script>
+</body>
+</html>

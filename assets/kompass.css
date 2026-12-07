@@ -218,3 +218,17 @@ details.teacher .say span{background:var(--card);border:2px solid var(--line);bo
 }
 @media (prefers-reduced-motion:reduce){.slide,.opt.bad,.mt.bad,.order.wrong .line{animation:none}}
 @media print{.top,.nav{display:none}}
+
+/* Рисованные картинки (assets/bilder.js) и словарные карточки */
+.pic{display:inline-block;width:84px;height:84px;vertical-align:middle}
+.pic svg{display:block;width:100%;height:100%}
+.q .pic{display:block;width:96px;height:96px;margin:.2rem 0 .3rem}
+.things{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:.75rem;margin:.9rem 0}
+.things div{background:var(--card);border:var(--bw) solid var(--line);border-radius:14px;padding:.55rem .5rem .6rem;text-align:center;box-shadow:3px 3px 0 var(--ink)}
+.things div:nth-child(odd){transform:rotate(-.7deg)} .things div:nth-child(even){transform:rotate(.6deg)}
+.things .pic{width:70px;height:70px}
+.things b{display:block;font-size:1.12rem;margin-top:.2rem}
+.things small{display:block;color:var(--muted);font-size:.9rem}
+.things .nopic{display:grid;place-items:center;height:70px;font-size:2rem;color:var(--soft)}
+html.show .things .pic{width:96px;height:96px}
+html.show .q .pic{width:150px;height:150px}

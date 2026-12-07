@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f3e6cc">
+<title>Stunde 02 · Der, die, das · Kompass Deutsch</title>
+<link rel="icon" href="../../assets/kompass.svg">
+<link rel="stylesheet" href="../../assets/kompass.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="../../assets/bilder.js"></script>
+<script src="../../assets/kompass.js"></script>
+<script>
+var B = window.BILD;
+function pic(k) { return '<span class="pic">' + B[k] + '</span>'; }
+/* словарная карточка: картинка (если есть), артикль, слово, перевод */
+function T(art, word, ru, k) {
+  return '<div>' + (k ? pic(k) : '<span class="nopic">?</span>') +
+    '<b><span class="art ' + art + '">' + art + '</span> ' + word + '</b><small>' + ru + '</small></div>';
+}
+
+Kompass.start({
+  id: '02-artikel-sachen', nr: '02', part: 'stunde',
+  title: 'Der, die, das: Sachen',
+  next: {
+    title: 'Hausaufgabe · домашнее задание',
+    text: 'Около 20 минут. Сделай его до следующего занятия.',
+    href: 'hausaufgabe.html', button: 'Открыть домашнее задание →',
+    qr: '../../qr/02-artikel-sachen-ha.png'
+  },
+  slides: [
+
+  /* ---------------- START ---------------- */
+  { type: 'start', phase: 'start',
+    title: 'Der, die, das: Sachen',
+    qr: '../../qr/02-artikel-sachen.png', qrText: 'Открой занятие на телефоне',
+    html: '<p class="lead">Stunde 02 · Lektion 3 · <i>Sachen. Wohnung</i></p>' +
+      '<p><b>Сегодня ты:</b></p><ul class="goals">' +
+      '<li>учишь <b>25 вещей</b> сразу с артиклем: der, das, die;</li>' +
+      '<li>понимаешь, когда говорить <b>ein / eine</b>, а когда <b>der / die / das</b>;</li>' +
+      '<li>отвечаешь «нет» с <b>kein / keine</b>;</li>' +
+      '<li>описываешь вещи: <i>Der Tisch ist neu. <b>Er</b> ist groß.</i></li></ul>' },
+
+  /* ---------------- AUFWÄRMEN ---------------- */
+  { type: 'diktat', phase: 'warm', time: '3 мин',
+    title: 'Zahlen-Diktat',
+    task: 'Я называю число по-немецки, ты пишешь его <b>цифрами</b>.',
+    items: [ { say: '14' }, { say: '40' }, { say: '16' }, { say: '60' }, { say: '33' }, { say: '72' }, { say: '27' }, { say: '99' } ] },
+
+  { type: 'choice', phase: 'warm', time: '3 мин',
+    title: 'Wiederholung: Fragen',
+    task: 'Вспоминаем прошлое занятие.',
+    items: [
+      { q: '___ wohnt Lisa? — In Bremen.', options: ['Wo', 'Woher', 'Wohin'], answer: 'Wo', hint: '«in Bremen» — где?' },
+      { q: 'Какой вопрос правильный?', options: ['Was machst du heute?', 'Was du machst heute?', 'Machst was du heute?'], answer: 'Was machst du heute?', hint: 'После W-слова сразу глагол.' },
+      { q: '___ kommt ihr? — Aus Kasachstan.', options: ['Woher', 'Wo', 'Wohin'], answer: 'Woher', hint: '«aus …» — откуда?' },
+      { q: 'Du ___ sehr viel. (arbeiten)', options: ['arbeitest', 'arbeitst', 'arbeiten'], answer: 'arbeitest', hint: 'Основа на -t → du arbeit<b>e</b>st.' },
+      { q: '___ alt bist du? — Dreizehn.', options: ['Wie', 'Was', 'Wann'], answer: 'Wie' },
+      { q: '___ gehst du? — Ins Kino.', options: ['Wohin', 'Wo', 'Woher'], answer: 'Wohin', hint: '«ins Kino» — куда?' }
+    ] },
+
+  /* ---------------- THEORIE ---------------- */
+  { type: 'text', phase: 'theorie', time: '3 мин',
+    title: 'Drei Artikel: der · das · die',
+    task: 'В немецком у каждого существительного есть род, и его показывает <b>артикль</b>.',
+    html: '<div class="wgrid">' +
+      '<div><b class="art der">der</b><span>мужской род</span><i>der Tisch · der Stuhl</i></div>' +
+      '<div><b class="art das">das</b><span>средний род</span><i>das Bett · das Auto</i></div>' +
+      '<div><b class="art die">die</b><span>женский род</span><i>die Lampe · die Tür</i></div></div>' +
+      '<div class="rule">Род часто <b>не совпадает</b> с русским. Поэтому слово учим <b>сразу с артиклем</b>: не «Buch», а «<span class="das">das Buch</span>».</div>' +
+      '<div class="trap">' +
+      '<div><span class="das">das Buch</span> — книга <small>(по-русски ж. р.)</small></div>' +
+      '<div><span class="der">der Brief</span> — письмо <small>(по-русски ср. р.)</small></div>' +
+      '<div><span class="das">das Bild</span> — картина <small>(по-русски ж. р.)</small></div>' +
+      '<div><span class="die">die Uhr</span> — часы <small>(по-русски мн. ч.!)</small></div></div>' +
+      '<div class="tip">Подсказки: слова на <b>-ung</b> всегда <span class="die">die</span> (die Wohnung, die Zeitung). ' +
+      'Многие слова на <b>-e</b> тоже <span class="die">die</span> (die Lampe, die Tasche, die Karte).</div>' },
+
+  { type: 'text', phase: 'theorie', time: '2 мин',
+    title: 'Sachen: <span class="der">der</span>',
+    task: 'Я называю слово, ты повторяешь его <b>с артиклем</b>.',
+    html: '<div class="things">' +
+      T('der', 'Tisch', 'стол', 'tisch') + T('der', 'Stuhl', 'стул', 'stuhl') + T('der', 'Schrank', 'шкаф', 'schrank') +
+      T('der', 'Computer', 'компьютер', 'computer') + T('der', 'Koffer', 'чемодан', 'koffer') + T('der', 'Schlüssel', 'ключ', 'schluessel') +
+      T('der', 'Brief', 'письмо', 'brief') + T('der', 'Kuli', 'ручка', 'kuli') + '</div>' },
+
+  { type: 'text', phase: 'theorie', time: '2 мин',
+    title: 'Sachen: <span class="das">das</span>',
+    task: 'Повторяй с артиклем. Особенно внимательно: das Buch, das Bild.',
+    html: '<div class="things">' +
+      T('das', 'Bett', 'кровать', 'bett') + T('das', 'Sofa', 'диван', 'sofa') + T('das', 'Fenster', 'окно', 'fenster') +
+      T('das', 'Bild', 'картина', 'bild') + T('das', 'Buch', 'книга', 'buch') + T('das', 'Handy', 'мобильный телефон', 'handy') +
+      T('das', 'Auto', 'машина', 'auto') + T('das', 'Haus', 'дом', 'haus') + T('das', 'Zimmer', 'комната', null) + '</div>' },
+
+  { type: 'text', phase: 'theorie', time: '2 мин',
+    title: 'Sachen: <span class="die">die</span>',
+    task: 'Повторяй с артиклем. Внимание: <span class="die">die Uhr</span> — это одни часы.',
+    html: '<div class="things">' +
+      T('die', 'Lampe', 'лампа', 'lampe') + T('die', 'Tür', 'дверь', 'tuer') + T('die', 'Uhr', 'часы', 'uhr') +
+      T('die', 'Tasche', 'сумка', 'tasche') + T('die', 'Kamera', 'фотоаппарат', 'kamera') + T('die', 'Karte', 'карта', 'karte') +
+      T('die', 'Zeitung', 'газета', 'zeitung') + T('die', 'Wohnung', 'квартира', null) + '</div>' },
+
+  { type: 'text', phase: 'theorie', time: '4 мин',
+    title: 'ein / eine — der / die / das',
+    html: '<table class="t"><thead><tr><th></th><th><span class="der">der</span></th><th><span class="das">das</span></th><th><span class="die">die</span></th></tr></thead><tbody>' +
+      '<tr><td>новое, «какой-то»</td><td><b>ein</b> Tisch</td><td><b>ein</b> Bett</td><td><b>eine</b> Lampe</td></tr>' +
+      '<tr><td>уже знаем, «этот»</td><td><b>der</b> Tisch</td><td><b>das</b> Bett</td><td><b>die</b> Lampe</td></tr></tbody></table>' +
+      '<div class="rule">Первый раз говорим о вещи → <b>ein / eine</b>.<br>Вещь уже знакома → <b>der / die / das</b>.</div>' +
+      '<p class="ex">Hier ist <b>ein</b> Auto. <b>Das</b> Auto ist neu.<span class="ru">Вот (какая-то) машина. (Эта) машина новая.</span></p>' +
+      '<p class="ex">Das ist <b>eine</b> Tasche. <b>Die</b> Tasche ist leer.<span class="ru">Это сумка. Сумка пустая.</span></p>' +
+      '<div class="tip"><b>Was ist das?</b> — Das ist <b>ein</b> Stuhl. (называем вещь)<br><b>Wo ist</b> der Schlüssel? (наш, тот самый ключ)</div>' },
+
+  { type: 'text', phase: 'theorie', time: '2 мин',
+    title: 'Nein: kein / keine',
+    html: '<p class="ex">Ist das <b>ein</b> Koffer? — Nein, das ist <b>kein</b> Koffer. Das ist eine Tasche.</p>' +
+      '<p class="ex">Ist das <b>eine</b> Uhr? — Nein, das ist <b>keine</b> Uhr. Das ist eine Lampe.</p>' +
+      '<div class="rule"><b>kein</b> = «не» перед существительным.<br>ein → <b>k</b>ein &nbsp;·&nbsp; eine → <b>k</b>eine</div>' +
+      '<div class="tip"><span class="sticker">Achtung!</span> Не говорим «<s>nicht ein</s>»: только <b>kein</b> Stuhl, <b>keine</b> Tür.</div>' },
+
+  { type: 'text', phase: 'theorie', time: '3 мин',
+    title: 'er · es · sie',
+    task: 'Вместо слова можно сказать местоимение. Оно зависит от <b>немецкого</b> артикля.',
+    html: '<div class="chips"><span class="der">der Tisch<small>der</small></span><span>→</span><span class="v">er<small>он</small></span></div>' +
+      '<div class="chips"><span class="das">das Buch<small>das</small></span><span>→</span><span class="v">es<small>оно</small></span></div>' +
+      '<div class="chips"><span class="die">die Lampe<small>die</small></span><span>→</span><span class="v">sie<small>она</small></span></div>' +
+      '<p class="ex">Wie ist der Tisch? — <b>Er</b> ist neu.</p>' +
+      '<p class="ex">Wie ist das Buch? — <b>Es</b> ist interessant.<span class="ru">а не «она»!</span></p>' +
+      '<p class="ex">Wie ist die Uhr? — <b>Sie</b> ist billig.<span class="ru">одна вещь → sie, а не «они»</span></p>' +
+      '<div class="rule">der → <b>er</b> · das → <b>es</b> · die → <b>sie</b></div>' },
+
+  { type: 'text', phase: 'theorie', time: '2 мин',
+    title: 'Wie ist …? Adjektive',
+    task: 'Прилагательные учим парами: противоположности.',
+    html: '<div class="wgrid">' +
+      '<div><b>groß — klein</b><span>большой — маленький</span></div>' +
+      '<div><b>neu — alt</b><span>новый — старый</span></div>' +
+      '<div><b>teuer — billig</b><span>дорогой — дешёвый</span></div>' +
+      '<div><b>gut — schlecht</b><span>хороший — плохой</span></div>' +
+      '<div><b>hell — dunkel</b><span>светлый — тёмный</span></div>' +
+      '<div><b>voll — leer</b><span>полный — пустой</span></div>' +
+      '<div><b>interessant</b><span>интересный</span></div></div>' +
+      '<div class="tip">После <b>ist</b> прилагательное не меняется:<br>Der Tisch ist <b>neu</b>. Das Bett ist <b>neu</b>. Die Lampe ist <b>neu</b>.</div>' },
+
+  /* ---------------- ÜBEN ---------------- */
+  { type: 'match', phase: 'ueben', time: '3 мин',
+    title: 'Wort ↔ перевод',
+    pairs: [['der Schlüssel', 'ключ'], ['die Tasche', 'сумка'], ['das Bild', 'картина'], ['der Schrank', 'шкаф'],
+            ['die Zeitung', 'газета'], ['das Fenster', 'окно'], ['der Kuli', 'ручка'], ['die Uhr', 'часы']] },
+
+  { type: 'choice', phase: 'ueben', time: '4 мин',
+    title: 'der, das oder die?',
+    task: 'Выбери артикль.',
+    items: [
+      { q: '<b>Buch</b> · книга', options: ['der', 'das', 'die'], answer: 'das', hint: 'По-русски «она», но по-немецки другой род.', explain: '<span class="das">das Buch</span> — средний род.' },
+      { q: '<b>Stuhl</b> · стул', options: ['der', 'das', 'die'], answer: 'der' },
+      { q: '<b>Lampe</b> · лампа', options: ['der', 'das', 'die'], answer: 'die', hint: 'Многие слова на -e женского рода.' },
+      { q: '<b>Bett</b> · кровать', options: ['der', 'das', 'die'], answer: 'das', hint: 'Не как в русском!' },
+      { q: '<b>Brief</b> · письмо', options: ['der', 'das', 'die'], answer: 'der', hint: 'Не как в русском!', explain: '<span class="der">der Brief</span> — мужской род.' },
+      { q: '<b>Uhr</b> · часы', options: ['der', 'das', 'die'], answer: 'die' },
+      { q: '<b>Fenster</b> · окно', options: ['der', 'das', 'die'], answer: 'das' },
+      { q: '<b>Schrank</b> · шкаф', options: ['der', 'das', 'die'], answer: 'der' },
+      { q: '<b>Wohnung</b> · квартира', options: ['der', 'das', 'die'], answer: 'die', hint: 'Вспомни правило про -ung.', explain: '-ung → всегда <span class="die">die</span>.' },
+      { q: '<b>Handy</b> · мобильный', options: ['der', 'das', 'die'], answer: 'das' }
+    ] },
+
+  { type: 'choice', phase: 'ueben', time: '4 мин',
+    title: 'Was ist das?',
+    task: 'Посмотри на картинку и выбери ответ: <i>Das ist …</i>',
+    items: [
+      { q: pic('stuhl'), options: ['ein Stuhl', 'eine Stuhl', 'ein Tisch'], answer: 'ein Stuhl', hint: 'der Stuhl → ein Stuhl.' },
+      { q: pic('lampe'), options: ['eine Lampe', 'ein Lampe', 'eine Uhr'], answer: 'eine Lampe', hint: 'die Lampe → eine Lampe.' },
+      { q: pic('buch'), options: ['ein Buch', 'eine Buch', 'ein Bild'], answer: 'ein Buch', hint: 'das Buch → ein Buch.' },
+      { q: pic('schluessel'), options: ['ein Schlüssel', 'eine Schlüssel', 'ein Koffer'], answer: 'ein Schlüssel' },
+      { q: pic('uhr'), options: ['eine Uhr', 'ein Uhr', 'eine Karte'], answer: 'eine Uhr', hint: 'die Uhr → eine Uhr.' },
+      { q: pic('fenster'), options: ['ein Fenster', 'eine Fenster', 'eine Tür'], answer: 'ein Fenster' }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '5 мин',
+    title: 'ein oder der?',
+    task: 'Впиши артикль. Первый раз — <b>ein/eine</b>, второй раз — <b>der/die/das</b>.',
+    hint: 'В первом предложении вещь новая (ein/eine). Во втором она уже знакома (der/die/das).',
+    items: [
+      { text: 'Hier ist [ein] Tisch. [Der] Tisch ist groß.' },
+      { text: 'Das ist [eine] Tasche. [Die] Tasche ist leer.' },
+      { text: 'Hier ist [ein] Bild. [Das] Bild ist teuer.' },
+      { text: 'Das ist [eine] Wohnung. [Die] Wohnung ist hell.' },
+      { text: 'Hier ist [ein] Koffer. [Der] Koffer ist voll.' },
+      { text: 'Das ist [ein] Sofa. [Das] Sofa ist alt.' }
+    ] },
+
+  { type: 'gap', phase: 'ueben', time: '3 мин',
+    title: 'Nein, das ist kein …',
+    task: 'Ответь «нет»: впиши <b>kein</b> или <b>keine</b>.',
+    hint: 'ein → kein, eine → keine.',
+    items: [
+      { text: 'Ist das ein Stuhl? — Nein, das ist [kein] Stuhl.' },
+      { text: 'Ist das eine Karte? — Nein, das ist [keine] Karte.' },
+      { text: 'Ist das ein Handy? — Nein, das ist [kein] Handy.' },
+      { text: 'Ist das eine Zeitung? — Nein, das ist [keine] Zeitung.' },
+      { text: 'Ist das ein Schrank? — Nein, das ist [kein] Schrank.' }
+    ] },
+
+  { type: 'choice', phase: 'ueben', time: '4 мин',
+    title: 'er, es oder sie?',
+    task: 'Замени слово местоимением.',
+    items: [
+      { q: 'Wie ist der Koffer? — ___ ist leer.', options: ['Er', 'Es', 'Sie'], answer: 'Er', hint: 'der → er.' },
+      { q: 'Wie ist die Kamera? — ___ ist teuer.', options: ['Er', 'Es', 'Sie'], answer: 'Sie', hint: 'die → sie.' },
+      { q: 'Wie ist das Zimmer? — ___ ist dunkel.', options: ['Er', 'Es', 'Sie'], answer: 'Es', hint: 'das → es.' },
+      { q: 'Wie ist das Buch? — ___ ist interessant.', options: ['Er', 'Es', 'Sie'], answer: 'Es', hint: 'Смотри на немецкий артикль: das Buch.', explain: 'das Buch → <b>es</b>, хотя «книга» — она.' },
+      { q: 'Wie ist der Brief? — ___ ist interessant.', options: ['Er', 'Es', 'Sie'], answer: 'Er', hint: 'Смотри на немецкий артикль: der Brief.', explain: 'der Brief → <b>er</b>, хотя «письмо» — оно.' },
+      { q: 'Wie ist die Uhr? — ___ ist teuer.', options: ['Er', 'Es', 'Sie'], answer: 'Sie', hint: 'die Uhr — одна вещь, женский род.', explain: 'die Uhr → <b>sie</b> (она), хотя по-русски «часы» — они.' },
+      { q: 'Wie ist das Bild? — ___ ist klein.', options: ['Er', 'Es', 'Sie'], answer: 'Es', hint: 'das Bild → ?' },
+      { q: 'Wie ist der Schrank? — ___ ist neu.', options: ['Er', 'Es', 'Sie'], answer: 'Er' }
+    ] },
+
+  { type: 'order', phase: 'ueben', time: '4 мин',
+    title: 'Satzbau',
+    task: 'Собери предложение. Первое слово само станет с заглавной буквы.',
+    hint: 'Глагол (ist) стоит на 2-м месте, в вопросе с W-словом тоже.',
+    items: [
+      { tiles: ['das', 'ist', 'eine', 'Lampe'], punct: '.' },
+      { tiles: ['die', 'Wohnung', 'ist', 'sehr', 'hell'], punct: '.' },
+      { tiles: ['wie', 'ist', 'das', 'Sofa'] },
+      { tiles: ['nein,', 'das', 'ist', 'kein', 'Buch'], punct: '.', hint: 'Начни с «Nein,».' },
+      { tiles: ['wo', 'ist', 'der', 'Schlüssel'] }
+    ] },
+
+  /* ---------------- FESTIGEN ---------------- */
+  { type: 'speak', phase: 'festigen', time: '6 мин',
+    title: 'Was ist das? Wie ist das?',
+    task: 'Преподаватель показывает вещь в комнате или на картинке. Ответь <b>тремя</b> предложениями.',
+    html: '<div class="card"><p class="ex">Das ist <b>ein</b> Tisch. <b>Der</b> Tisch ist groß. <b>Er</b> ist neu.</p>' +
+      '<p class="ex">Das ist <b>eine</b> Lampe. <b>Die</b> Lampe ist hell. <b>Sie</b> ist alt.</p></div>' +
+      '<div class="things">' + ['sofa', 'koffer', 'bild', 'handy', 'tasche', 'auto'].map(function (k) { return '<div>' + pic(k) + '</div>'; }).join('') + '</div>',
+    hints: ['Das ist ein … / eine …', 'Der … / Das … / Die … ist groß, klein, neu, alt …', 'Er / Es / Sie ist …', 'Nein, das ist kein … / keine …'],
+    teacher: '<p>Показывайте вещи в комнате или картинки. Ожидаемые ответы:</p>' +
+      '<p>Das ist ein Sofa. Das Sofa ist groß. Es ist alt. · Das ist ein Koffer. Der Koffer ist voll. Er ist groß.<br>' +
+      'Das ist ein Bild. Das Bild ist klein. Es ist teuer. · Das ist ein Handy. Das Handy ist neu. Es ist gut.<br>' +
+      'Das ist eine Tasche. Die Tasche ist leer. Sie ist billig. · Das ist ein Auto. Das Auto ist neu. Es ist teuer.</p>' +
+      '<p>Потом поменяйтесь ролями: она спрашивает «Was ist das? Ist das ein …?», а вы иногда нарочно ошибаетесь, чтобы она ответила «Nein, das ist kein …».</p>' },
+
+  { type: 'write', phase: 'festigen', time: '6 мин',
+    title: 'Übersetze',
+    task: 'Переведи на немецкий.',
+    items: [
+      { q: 'Это лампа.', answers: ['Das ist eine Lampe.'] },
+      { q: 'Лампа светлая.', answers: ['Die Lampe ist hell.'] },
+      { q: 'Это не сумка.', answers: ['Das ist keine Tasche.'] },
+      { q: 'Wie ist das Buch? — Она (книга) интересная.', answers: ['Es ist interessant.', 'Das Buch ist interessant.'], hint: 'das Buch → es.' },
+      { q: 'Wie ist die Uhr? — Они (часы) дешёвые.', answers: ['Sie ist billig.', 'Die Uhr ist billig.'], hint: 'die Uhr — одна вещь: sie ist …' },
+      { q: 'Где ключ?', answers: ['Wo ist der Schlüssel?'] },
+      { q: 'Квартира большая и светлая.', answers: ['Die Wohnung ist groß und hell.'] }
+    ] },
+
+  /* ---------------- ZIEL ---------------- */
+  { type: 'choice', phase: 'ziel', time: '4 мин',
+    title: 'Mini-Test',
+    task: '8 вопросов. Отвечай сама, без подсказок.',
+    items: [
+      { q: 'Какой артикль у слова <b>Tür</b>?', options: ['der', 'das', 'die'], answer: 'die' },
+      { q: 'Ist das ein Bett? — Nein, das ist ___ Bett.', options: ['kein', 'keine', 'nicht'], answer: 'kein' },
+      { q: 'Hier ist ___ Auto. Das Auto ist neu.', options: ['ein', 'eine', 'der'], answer: 'ein' },
+      { q: 'Wie ist das Handy? — ___ ist gut.', options: ['Es', 'Sie', 'Er'], answer: 'Es' },
+      { q: 'Wie ist die Lampe? — ___ ist hell.', options: ['Sie', 'Es', 'Er'], answer: 'Sie' },
+      { q: 'Wo ist ___ Schlüssel?', options: ['der', 'die', 'das'], answer: 'der' },
+      { q: '<b>teuer</b> — это …', options: ['дорогой', 'дешёвый', 'тёмный'], answer: 'дорогой' },
+      { q: 'Как правильно?', options: ['Das ist eine Zeitung.', 'Das ist ein Zeitung.', 'Das ist Zeitung.'], answer: 'Das ist eine Zeitung.' }
+    ] },
+
+  { type: 'result' }
+  ]
+});
+</script>
+</body>
+</html>
